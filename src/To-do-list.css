@@ -1,0 +1,94 @@
+.to-do-list {
+    text-align: center;
+    margin: 20vh auto;
+    width: 80vw;
+    display: grid;
+    row-gap: 1rem;
+    background: black;
+    padding: 1.5rem;
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+.to-do-list:hover {
+    scale: 1.1;
+    background: rgba(15, 15, 15, 0.467);
+}
+.to-do-list h1 {
+    font-size: 2.8rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.task {
+    padding: 0.5rem;
+    width: 70%;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+button {
+    cursor: pointer;
+}
+.add-task button {
+    padding: 0.5rem;
+    margin-left: 5px;
+    border: 0px;
+    border-radius: 5px;
+    background-color: rgba(37, 251, 4, 0.9);
+    color: white;
+    font-size:  1rem;
+    transition: all 0.5s;
+}
+.add-task button:hover {
+    background: white;
+    color: rgba(37, 251, 4, 0.9);
+}
+.tasks {
+    padding: 10px;
+    background: black;
+    border: 2px solid white;
+    text-align: left;
+    border-radius: 10px;
+    display: grid;
+    row-gap: 1rem;
+}
+.tasks:hover {
+    background: rgba(0, 0, 0, 0.481);
+}
+.tasks ul {
+    display: grid;
+    row-gap: 1rem;
+}
+.tasks li {
+    list-style: none;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.to-do-list {
+    display: inline-block;
+}
+.btns {
+    display: inline-block;   
+}
+.btns button {
+    padding: 0.5rem;
+    color: white;
+    background: rgba(255, 0, 0, 0.9);
+    border: 0px;
+    border-radius: 5px;
+    margin: 0px 5px;
+    transition: all 0.5s;
+}
+.btns button:hover {
+    background: white;
+    color: rgba(255, 0, 0, 0.9);
+}
+.btns .directional {
+    background: transparent;
+    border: 1px solid white;
+    transition: all 0.5s;
+}
+.btns .directional:hover {
+    background: rgba(37, 251, 4, 0.9);
+    border: 0px;
+}
